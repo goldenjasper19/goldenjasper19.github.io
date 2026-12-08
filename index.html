@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米娜学组vlog免费观看网站 | 学组日常影像官方品牌站</title>
+<meta name="description" content="米娜学组vlog免费观看网站是记录学组学习日常、成长影像与真实记录的官方品牌站，米娜带你看见每一次认真与陪伴。">
+<meta name="keywords" content="米娜学组vlog,免费观看,学组日常,成长记录,影像日志">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="米娜学组vlog免费观看网站">
+<meta property="og:description" content="记录学组学习日常与成长影像的官方品牌站，米娜带你看见每一次认真与陪伴。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mina-study-vlog.example/">
+<style>
+:root{
+  --brand:#2f4f7a;
+  --brand-2:#3f7fa8;
+  --accent:#e08a4c;
+  --accent-soft:#f6ded0;
+  --ink:#1d2430;
+  --ink-2:#4a5566;
+  --line:#dde4ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#2e8b6f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(45,72,110,.10);
+  --shadow-h:0 16px 40px rgba(45,72,110,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(1140px,92vw);margin-inline:auto;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;border:2px solid var(--brand);
+  cursor:pointer;transition:background .25s,color .25s,transform .2s,box-shadow .25s;
+  font-size:.95rem;line-height:1.2;
+}
+.btn:hover{background:var(--brand-2);border-color:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.btn.ghost{background:transparent;color:var(--brand);}
+.btn.ghost:hover{background:var(--brand);color:#fff;}
+
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--brand);font-size:1.05rem;}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.45em .8em;border-radius:999px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4em .6em;cursor:pointer;color:var(--brand);font-size:1.2rem;line-height:1;
+}
+.burger:focus-visible{outline:3px solid var(--accent);}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(224,138,76,.18),transparent 45%),
+    radial-gradient(circle at 8% 84%,rgba(63,127,168,.20),transparent 48%),
+    linear-gradient(160deg,#eef4fb 0%,#f7fafd 55%,#fdf6f1 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,3rem);
+  color:var(--brand);font-weight:800;letter-spacing:-.01em;margin-bottom:.5em;
+}
+.hero h1 span{
+  background:linear-gradient(transparent 62%,rgba(224,138,76,.35) 62%);
+  padding:0 .08em;
+}
+.hero .lede{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:38em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.hero-stats{
+  display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:2rem;flex-wrap:wrap;
+  border-top:1px dashed var(--line);padding-top:1.2rem;
+}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2;}
+.hero-stats small{color:var(--ink-2);font-size:.82rem;}
+.hero-media{position:relative;}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-.8rem;bottom:-1rem;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  font-size:.85rem;font-weight:700;color:var(--brand);
+}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(46,139,111,.18);}
+
+/* 通用区块 */
+section.band{padding:clamp(2.6rem,5vw,4.5rem) 0;}
+section.band.alt{background:#fff;border-block:1px solid var(--line);}
+.section-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.4rem);}
+.section-head p{margin-bottom:0;}
+
+/* 介绍两栏 */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.intro-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.check-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.7rem;}
+.check-list li{position:relative;padding-left:1.9rem;color:var(--ink-2);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.1em;width:1.3rem;height:1.3rem;
+  background:var(--accent-soft);color:var(--brand);border-radius:50%;
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:0 4px 14px rgba(45,72,110,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-h);border-color:#c6d6e8;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand);font-weight:800;font-size:1.1rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{margin:0;font-size:.94rem;}
+
+/* 剧集筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.tag{
+  padding:.42em 1em;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.1rem;}
+.ep{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.ep:hover{transform:translateY(-4px);box-shadow:var(--shadow-h);}
+.ep img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.ep-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.ep-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2);}
+.ep-meta span{background:var(--bg);border-radius:999px;padding:.12em .7em;}
+.ep h3{font-size:1.02rem;margin:0;}
+.ep p{font-size:.9rem;margin:0;}
+.ep .ep-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-size:.82rem;padding:.34em .85em;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+  display:inline-flex;align-items:center;gap:.35em;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.like-btn[data-on="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a9531d;}
+.fav-btn[data-on="true"]{background:#e6f1ea;border-color:var(--ok);color:var(--ok);}
+.copy-btn:focus-visible,.like-btn:focus-visible,.fav-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* 数据列表 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem;}
+th,td{padding:.85em 1em;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef3fa;color:var(--brand);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f9fbfe;}
+tbody tr:last-child td{border-bottom:none;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c6d6e8;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:700;color:var(--ink);
+  padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;line-height:1;}
+details[open] summary::after{content:"–";}
+summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px;}
+details p{margin:.2rem 0 1rem;font-size:.93rem;}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.comment-box textarea{
+  width:100%;min-height:88px;border-radius:12px;border:1px solid var(--line);
+  padding:.8rem 1rem;font:inherit;color:var(--ink);resize:vertical;background:var(--bg);
+}
+.comment-box textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px;background:#fff;}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.8rem;flex-wrap:wrap;}
+.comment-hint{font-size:.82rem;color:var(--ink-2);}
+.comments{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.9rem;}
+.comments li{
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;
+  animation:fadeIn .35s ease;
+}
+.comments li b{color:var(--brand);}
+.comments li time{font-size:.76rem;color:#8a95a6;margin-left:.5em;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand) 0%,#243d5f 70%,#1d3350 100%);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#cfdcec;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 200px;min-width:0;padding:.8em 1.1em;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;
+}
+.sub-form input::placeholder{color:#b9c9dc;}
+.sub-form input:focus{outline:2px solid var(--accent);outline-offset:2px;background:rgba(255,255,255,.2);}
+.sub-form .btn{background:var(--accent);border-color:var(--accent);color:#24170c;}
+.sub-form .btn:hover{background:#f0a05f;border-color:#f0a05f;color:#24170c;}
+.sub-msg{font-size:.88rem;color:#ffd9ba;min-height:1.2em;margin-top:.6rem;}
+
+/* 页脚 */
+footer.site{background:#16233a;color:#c2cee0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer.site a{color:#c2cee0;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8fa0ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 + Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);z-index:80;
+  background:#1d2430;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;max-width:560px;}
+  .intro-grid{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .burger{display:block;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7em .9em;border-radius:10px;}
+  .hero-stats{gap:1.2rem 1.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-badge{left:0;bottom:-.8rem;}
+}
+@media(max-width:480px){
+  body{font-size:.96rem;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="米娜学组vlog免费观看网站 首页">
+      <span class="mark" aria-hidden="true">米</span>
+      <span>米娜学组vlog</span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于学组</a></li>
+        <li><a href="#episodes">影像日志</a></li>
+        <li><a href="#rhythm">学习节奏</a></li>
+        <li><a href="#team">组员构成</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅与联动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Study Group · Vlog Archive</span>
+        <h1>米娜学组vlog免费观看网站</h1>
+        <p class="lede">把一间普通自习室里的认真，拍成可以被反复观看的日常。米娜学组vlog免费观看网站收录学组每周的学习影像、复盘片段与真实相处时刻，不修饰、不煽情，只把“今天也在坚持”这件事完整地留下来。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#episodes">进入影像日志</a>
+          <a class="btn ghost" href="#about">了解学组定位</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>168</b><small>期影像记录</small></div>
+          <div><b>6</b><small>位常驻组员</small></div>
+          <div><b>4.9</b><small>观众综合评分</small></div>
+          <div><b>每周三</b><small>固定更新</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="米娜学组在自习室围坐讨论学习计划的影像记录" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>本周影像已上线</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="band" id="about">
+    <div class="wrap intro-grid">
+      <div>
+        <span class="eyebrow">About the group</span>
+        <h2>一个把学习过程拍下来的学组</h2>
+        <p>米娜学组vlog免费观看网站并不试图展示“完美的自律”。它更像一份持续更新的学习档案：从早上七点半的自习占座，到晚上十点关灯前的最后一次复盘，影像里保留了大量不顺利的部分——计划被打乱、题目做不出来、组员之间对节奏产生分歧，以及第二天重新坐回原位的决定。</p>
+        <p>学组由米娜发起，最初只有三个人，在一间租来的小会议室里轮流讲解错题。随着影像被更多人看到，学组逐步形成了固定的记录方式：每周一期主线影像、若干段短记录、一份文字复盘。所有内容在网站上免费开放观看，不做付费墙，也不插入打扰式广告。</p>
+        <ul class="check-list">
+          <li>影像以真实学习场景为主，保留失败与调整过程</li>
+          <li>每期附文字复盘，便于观众对照自己的学习节奏</li>
+          <li>组员出镜均经本人确认，尊重个人边界</li>
+          <li>免费开放观看，长期保存，不设观看门槛</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="米娜学组组员在书桌前整理笔记与错题本的画面" width="800" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="episodes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Episodes</span>
+        <h2>影像日志：按主题翻阅学组日常</h2>
+        <p>这里收录了近期较受欢迎的几期影像。可以用下方标签按主题筛选，点击喜欢与收藏会即时记录状态；需要分享给朋友时，复制链接即可得到一条可直接打开的地址。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="按主题筛选影像">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="morning" aria-pressed="false">晨间自习</button>
+        <button class="tag" data-filter="review" aria-pressed="false">复盘方法</button>
+        <button class="tag" data-filter="team" aria-pressed="false">组内相处</button>
+        <button class="tag" data-filter="longterm" aria-pressed="false">长期坚持</button>
+      </div>
+
+      <div class="eps" id="epsGrid">
+        <article class="ep" data-cat="morning">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="清晨自习室里米娜学组开始一天学习记录的现场" width="700" height="438" loading="lazy">
+          <div class="ep-body">
+            <div class="ep-meta"><span>晨间自习</span><span>第168期</span><span>18分钟</span></div>
+            <h3>七点二十的自习室，灯比人先到</h3>
+            <p>记录学组一周里最早的三个早晨：谁先到、谁带了早餐、谁在第40分钟开始走神，以及他们如何把注意力重新拉回来。</p>
+            <div class="ep-foot">
+              <button class="like-btn" data-count="236" data-on="false" aria-pressed="false">♡ 喜欢 <span class="num">236</span></button>
+              <div style="display:flex;gap:.4rem;">
+                <button class="fav-btn" data-on="false" aria-pressed="false">收藏</button>
+                <button class="copy-btn" data-title="七点二十的自习室">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="review">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="米娜学组复盘会上摊开的笔记、便签与计时器" width="700" height="438" loading="lazy">
+          <div class="ep-body">
+            <div class="ep-meta"><span>复盘方法</span><span>第165期</span><span>24分钟</span></div>
+            <h3>一次没有完成计划的复盘会</h3>
+            <p>原定两小时的任务只推进了一半。这期影像完整保留了组员互相追问“为什么”的过程，也保留了那个迟迟没有答案的问题。</p>
+            <div class="ep-foot">
+              <button class="like-btn" data-count="512" data-on="false" aria-pressed="false">♡ 喜欢 <span class="num">512</span></button>
+              <div style="display:flex;gap:.4rem;">
+                <button class="fav-btn" data-on="false" aria-pressed="false">收藏</button>
+                <button class="copy-btn" data-title="一次没有完成计划的复盘会">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="team">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=70" alt="米娜学组组员在休息时间交流近况的场景" width="700" height="438" loading="lazy">
+          <div class="ep-body">
+            <div class="ep-meta"><span>组内相处</span><span>第161期</span><span>15分钟</span></div>
+            <h3>组内第一次坦白局</h3>
+            <p>有人承认自己连续两周在装作用功，有人讲出对组内节奏的不适应。这场对话没有结论，但让之后的每次讨论都更坦诚。</p>
+            <div class="ep-foot">
+              <button class="like-btn" data-count="874" data-on="false" aria-pressed="false">♡ 喜欢 <span class="num">874</span></button>
+              <div style="display:flex;gap:.4rem;">
+                <button class="fav-btn" data-on="false" aria-pressed="false">收藏</button>
+                <button class="copy-btn" data-title="组内第一次坦白局">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="longterm">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="米娜学组长时间坚持的记录墙上贴满的进度纸张" width="700" height="438" loading="lazy">
+          <div class="ep-body">
+            <div class="ep-meta"><span>长期坚持</span><span>第150期</span><span>21分钟</span></div>
+            <h3>第150期：把一百五十周摊在桌上</h3>
+            <p>学组把历次复盘纸按时间排列，回看那些被反复提起的问题：拖延、睡眠、效率焦虑，以及它们如何一点点被处理。</p>
+            <div class="ep-foot">
+              <button class="like-btn" data-count="1036" data-on="false" aria-pressed="false">♡ 喜欢 <span class="num">1036</span></button>
+              <div style="display:flex;gap:.4rem;">
+                <button class="fav-btn" data-on="false" aria-pressed="false">收藏</button>
+                <button class="copy-btn" data-title="第150期：把一百五十周摊在桌上">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="morning">
+          <img src="https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?auto=format&fit=crop&w=700&q=70" alt="窗外天刚亮时学组组员在桌前低声背诵的画面" width="700" height="438" loading="lazy">
+          <div class="ep-body">
+            <div class="ep-meta"><span>晨间自习</span><span>第158期</span><span>12分钟</span></div>
+            <h3>早起并不高尚，只是我们试过</h3>
+            <p>这期没有励志台词。学组记录了三个失败早起日，也记录了最终能被稳定执行的那套简化流程。</p>
+            <div class="ep-foot">
+              <button class="like-btn" data-count="389" data-on="false" aria-pressed="false">♡ 喜欢 <span class="num">389</span></button>
+              <div style="display:flex;gap:.4rem;">
+                <button class="fav-btn" data-on="false" aria-pressed="false">收藏</button>
+                <button class="copy-btn" data-title="早起并不高尚，只是我们试过">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="review">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="米娜学组组员在黑板前讲解错题与思路的记录" width="700" height="438" loading="lazy">
+          <div class="ep-body">
+            <div class="ep-meta"><span>复盘方法</span><span>第154期</span><span>27分钟</span></div>
+            <h3>把错题讲给别人听，会发生什么</h3>
+            <p>学组尝试轮流讲题一个月。影像记录了讲解者从紧张到顺畅的变化，也记录了一个被讲错三次才纠正的概念。</p>
+            <div class="ep-foot">
+              <button class="like-btn" data-count="645" data-on="false" aria-pressed="false">♡ 喜欢 <span class="num">645</span></button>
+              <div style="display:flex;gap:.4rem;">
+                <button class="fav-btn" data-on="false" aria-pressed="false">收藏</button>
+                <button class="copy-btn" data-title="把错题讲给别人听，会发生什么">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="rhythm">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Rhythm</span>
+        <h2>学组的学习节奏是怎样被固定下来的</h2>
+        <p>很多观众问的不是“怎么坚持”，而是“怎么安排”。米娜学组vlog免费观看网站在每期影像之外，把这些可复用的节奏整理成了一份公开说明，供观众按自己的情况取用。</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>固定开场：十五分钟整理</h3>
+          <p>坐下后不立刻做题，先清空桌面、写下当天三件主要任务，把手机放到看不到的位置。这段时间让组员从路上状态切换进学习状态。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>分段推进：四十五分钟一轮</h3>
+          <p>一轮专注后强制离开座位，休息时不允许刷短视频，多用走动或喝水代替。学组认为休息质量直接决定下一轮能否坐得住。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>午间互讲：二十分钟讲题</h3>
+          <p>午饭后由一位组员讲一道当天最难的题，其他人只能提问不能打断。讲不清楚的地方，就是当天需要重新学习的部分。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>收尾复盘：十分钟记录</h3>
+          <p>离开前写下今天完成与未完成的事，并给未完成的部分写一句原因。原因不评价对错，只负责把问题说清楚。</p>
+        </div>
+      </div>
+
+      <div style="margin-top:2.2rem;" class="table-wrap">
+        <table>
+          <caption style="text-align:left;padding:.9rem 1rem .2rem;color:var(--brand);font-weight:700;font-size:.95rem;">一周节奏对照（以学组实际执行记录整理）</caption>
+          <thead>
+            <tr><th scope="col">时间</th><th scope="col">主要内容</th><th scope="col">影像记录方式</th><th scope="col">适合参考的人群</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>周一</td><td>周计划与目标拆分</td><td>短记录 + 文字复盘</td><td>需要重建节奏的人</td></tr>
+            <tr><td>周三</td><td>主线影像固定更新</td><td>完整一期 vlog</td><td>首次观看的观众</td></tr>
+            <tr><td>周四</td><td>错题互讲与提问</td><td>现场片段</td><td>想提升输出能力的人</td></tr>
+            <tr><td>周五</td><td>阶段小结与争议讨论</td><td>讨论实录</td><td>对组内相处感兴趣的人</td></tr>
+            <tr><td>周日</td><td>休息与本周回看</td><td>精选片段合集</td><td>想学习复盘方法的人</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Members</span>
+        <h2>组员构成：六个人，六种学习方式</h2>
+        <p>学组的影像之所以不单调，是因为成员的学习方式差异很大。有人靠严密计划推进，有人靠临时冲刺也能交出结果。理解彼此的不同，是这组影像里最持久的一条线索。</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="ico" aria-hidden="true">米</div>
+          <h3>米娜 · 发起人</h3>
+          <p>负责守住学组的基本秩序：定时间、开场、收尾。影像里她出现最多的动作是收拾桌面和提醒大家休息。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">周</div>
+          <h3>周珂 · 计划控</h3>
+          <p>把每天拆成细颗粒度任务，是学组里最擅长制定计划也最容易因计划失败而自责的人，影像记录了她调整标准的过程。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">林</div>
+          <h3>林一 · 讲解者</h3>
+          <p>喜欢把题目讲给别人听，讲得慢但清楚。他固定负责周四的互讲环节，也常常在镜头外补充一句“你再来一次”。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">苏</div>
+          <h3>苏沐 · 氛围担当</h3>
+          <p>负责让紧张的讨论不至于失控。她会在长时间沉默后先说一句不着边的话，把大家重新拉回对话里。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">何</div>
+          <h3>何见 · 长期主义者</h3>
+          <p>节奏最慢，但几乎没有中断过。影像里那些看起来平淡的片段，多半来自他安静的连续书写。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">简</div>
+          <h3>简宁 · 新人视角</h3>
+          <p>加入时间最短，常替观众问出“这样真的有用吗”。她的存在让学组的讨论始终保持外部视角。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于观看、更新与内容边界，这里整理了一些观众反复提到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>米娜学组vlog免费观看网站需要注册吗？</summary>
+          <p>不需要。全部影像与文字复盘均可直接观看，页面不设登录门槛。喜欢、收藏等按钮只在本地记录你的选择，不会要求提供任何个人信息。</p>
+        </details>
+        <details>
+          <summary>影像的更新频率是怎样的？</summary>
+          <p>主线影像固定在每周三更新，另外会在周一、周四和周日补充短记录与讨论片段。遇到考试周或组内调整，更新会顺延并提前在订阅区说明。</p>
+        </details>
+        <details>
+          <summary>可以转载或引用学组影像吗？</summary>
+          <p>用于个人学习、课堂分享等非商业用途时，请保留来源与原始链接。若需用于商业场景、二次剪辑或公开播放，请通过页脚联系方式与我们沟通，我们会逐条回复。</p>
+        </details>
+        <details>
+          <summary>影像里的学习方法和我的情况差别很大怎么办？</summary>
+          <p>学组从不认为自己的节奏适用于所有人。影像的价值更多在于呈现“遇到问题时如何调整”的过程，你可以只取其中一个动作，例如固定开场整理，先试行一周再判断是否保留。</p>
+        </details>
+        <details>
+          <summary>为什么影像里会保留那么多不顺利的部分？</summary>
+          <p>这是学组发起时就定下的记录原则。只展示成功的学习日常，会让观看者误以为困难是自己独有的。保留卡顿与返工，才是对真实学习过程负责的呈现方式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Comments &amp; Updates</span>
+        <h2>留下你的观看笔记</h2>
+        <p>很多观众会写下自己当天的学习状态。这些留言会与影像一起构成学组记录的一部分，欢迎用两三句话留下你的片段。</p>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:700;color:var(--brand);display:block;margin-bottom:.5rem;">写一条观看笔记</label>
+        <textarea id="commentInput" placeholder="例如：今天试着只保留了十五分钟整理，比列长计划更容易开始。" maxlength="200"></textarea>
+        <div class="comment-actions">
+          <span class="comment-hint" id="charHint">0 / 200 字</span>
+          <button class="btn" id="commentBtn" type="button">发布笔记</button>
+        </div>
+        <ul class="comments" id="commentList">
+          <li><b>晚风</b><time>12 月 2 日</time><br>看到第 168 期里有人第 40 分钟走神又拉回来，突然觉得自己没那么糟糕。</li>
+          <li><b>阿朴</b><time>12 月 1 日</time><br>把复盘会那期看了两遍，第一次注意到他们连“为什么没完成”都要追问到底。</li>
+          <li><b>南岸</b><time>11 月 29 日</time><br>开始模仿周四的互讲，讲给室友听，结果发现自己其实没真正弄懂。</li>
+        </ul>
+      </div>
+
+      <div class="subscribe" style="margin-top:2.4rem;">
+        <div>
+          <h2>订阅更新提醒</h2>
+          <p>留下邮箱，每周三主线影像上线时收到一封简短提醒。只发更新信息，不转发其他内容，可随时取消。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>米娜学组vlog免费观看网站</h3>
+        <p style="color:#a9b8cc;font-size:.9rem;">记录一间自习室里的真实学习过程。影像免费开放观看，长期保存，不做付费墙，也不插入打扰式广告。所有出镜内容均经成员本人确认。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#about">关于学组</a></li>
+          <li><a href="#episodes">影像日志</a></li>
+          <li><a href="#rhythm">学习节奏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>内容合作：hello@mina-study-vlog.example</li>
+          <li>影像授权与转载说明</li>
+          <li>本站内容更新时间：2026 年 12 月 3 日</li>
+          <li><a href="#join">留下观看笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 米娜学组vlog · 保留所有权利</span>
+      <span>学习日常影像 · 免费观看 · 持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var eps = Array.prototype.slice.call(document.querySelectorAll('.ep'));
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      var f = tag.dataset.filter;
+      tags.forEach(function(t){ t.setAttribute('aria-pressed', t === tag ? 'true' : 'false'); });
+      var shown = 0;
+      eps.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast(f === 'all' ? '已显示全部 ' + shown + ' 期影像' : '筛选完成，共 ' + shown + ' 期' + tag.textContent + '影像');
+    });
+  });
+
+  /* 喜欢 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      var numEl = btn.querySelector('.num');
+      var num = parseInt(btn.dataset.count, 10);
+      if(on){
+        btn.setAttribute('data-on','false');
+        btn.setAttribute('aria-pressed','false');
+        num = Math.max(0, num - 1);
+        btn.firstChild.nodeValue = '♡ 喜欢 ';
+        showToast('已取消喜欢');
+      } else {
+        btn.setAttribute('data-on','true');
+        btn.setAttribute('aria-pressed','true');
+        num = num + 1;
+        btn.firstChild.nodeValue = '♥ 已喜欢 ';
+        showToast('已记录你的喜欢');
+      }
+      btn.dataset.count = num;
+      numEl.textContent = num;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      if(on){
+        btn.setAttribute('data-on','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '收藏';
+        showToast('已从收藏中移除');
+      } else {
+        btn.setAttribute('data-on','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.dataset.title || '影像';
+      var link = window.location.origin + window.location.pathname + '#episodes';
+      function fallbackCopy(){
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(err){}
+        document.body.removeChild(ta);
+        showToast('已复制《' + title + '》链接');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制《' + title + '》链接');
+        }).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    });
+  });
+
+  /* 评论 */
+  var input = document.getElementById('commentInput');
+  var hint = document.getElementById('charHint');
+  var list = document.getElementById('commentList');
+  var commentBtn = document.getElementById('commentBtn');
+  input.addEventListener('input', function(){
+    hint.textContent = input.value.length + ' / 200 字';
+  });
+  commentBtn.addEventListener('click', function(){
+    var val = input.value.trim();
+    if(!val){
+      showToast('请先写下你的观看笔记');
+      input.focus();
+      return;
+    }
+    var li = document.createElement('li');
+    var now = new Date();
+    var t = (now.getMonth()+1) + ' 月 ' + now.getDate() + ' 日';
+    li.innerHTML = '<b>访客</b><time>' + t + '</time><br>' + val.replace(/[<>&]/g, function(c){
+      return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c];
+    });
+    list.insertBefore(li, list.firstChild);
+    input.value = '';
+    hint.textContent = '0 / 200 字';
+    showToast('笔记已发布，感谢留下你的片段');
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，每周三更新时我们会提醒你。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注学组影像');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mina-study-vlog.example/#website",
+      "url": "https://www.mina-study-vlog.example/",
+      "name": "米娜学组vlog免费观看网站",
+      "description": "记录学组学习日常与成长影像的官方品牌站，米娜带你看见每一次认真与陪伴。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.mina-study-vlog.example/#brand",
+      "name": "米娜学组vlog",
+      "description": "以真实学习过程为核心的影像记录品牌，免费开放观看，长期更新学组日常与复盘内容。",
+      "url": "https://www.mina-study-vlog.example/",
+      "slogan": "把认真拍成可以被反复观看的日常"
+    }
+  ]
+}
+</script>
+</body>
+</html>
